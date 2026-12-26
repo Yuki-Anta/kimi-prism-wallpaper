@@ -5,6 +5,8 @@
 https://github.com/Yuki-Anta/kimi-prism-wallpaper/releases/download/v0.1.0/kimi-prism-wallpaper-demo-voice.mp4
 
 > ▶️ 点击上方链接播放/下载带解说演示视频（38s 1080p，亦可在 [Release v0.1.0](https://github.com/Yuki-Anta/kimi-prism-wallpaper/releases/tag/v0.1.0) 页面观看）
+
+📺 **B站同步演示视频（带配音解说）**：https://www.bilibili.com/video/BV1wzSEzAEPJ
 ### 界面与效果预览
 
 **设置面板全览**（配色 / 强调色 / 压暗模糊浓度滑杆 / 自适应切换）：
@@ -61,32 +63,3 @@ python3 uninstall.py      # 卸载
 
 - **点「壁纸」胶囊**（或按 `Alt+K`）：打开/收起设置面板。
 - **导入小红车（Wallpaper Engine）壁纸**：点击「导入本地视频」，到 Steam 目录 `steamapps\workshop\content\431960\<壁纸ID>\` 里选择 `.mp4` 文件即可实时播放。网页/场景 `.pkg` 类型壁纸建议使用静态预览图导入。
-- **调整文字可读性**：觉得背景太亮就拉高「背景遮罩压暗」或「面板背景浓度」；想一点配色都不改就选「仅换壁纸」。
-- **重置按钮/面板位置**：面板底部有「重置按钮与面板位置」按钮。
-
-## 客户端更新后补丁没了？
-
-Kimi Code Desktop 更新时会整体替换 `desktop-dist` 目录，本补丁和 KCM 一样会被清掉（属正常现象）。**你的壁纸选择、滑杆设置（localStorage）和导入的视频（IndexedDB）都不会丢。**
-
-恢复只需双击 `restore.cmd`（或重跑 `install.ps1`），然后按 `Ctrl+R`。
-
-## 卸载
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1
-```
-
-再按一次 `Ctrl+R` 即恢复官方原貌。卸载脚本只精准删除 `/kwp/loader.js` 那一行引用并移除 `desktop-dist\kwp` 目录，**不会覆盖整个 `index.html`**，因此 KCM 等其他补丁不受影响。你的本地设置如需彻底清理，可清除 Kimi Code 的站点数据或忽略（不占用多少空间）。
-
-## 侵入范围与安全说明
-
-- 修改的唯一官方文件：`<Kimi Code>\resources\desktop-dist\index.html`，插入一行 `<script src="/kwp/loader.js?v=..."></script>`。安装前会自动备份 `index.html.bak-kwp` 到同目录，并在解压目录的 `backups/` 留时间戳快照。
-- 唯一新增的宿主目录：`resources\desktop-dist\kwp\`。
-- **不改** `app.asar`，**不改**官方打包的 JS/CSS bundle，**不写**注册表，**不起**常驻后台服务，**不上传**任何数据。
-- 运行时只操作自己创建的 `#kwp-*` DOM 元素、颜色 CSS 变量以及让内层重复底色壳透明（防多层 `var(--color-bg)` 叠乘把壁纸压黑）。若未来官方版本修改压缩类名，最坏情况只是壁纸透亮度需要微调，不影响客户端功能。
-- 内置默认壁纸为原创 AI 辅助生成作品，可自由作为本工具的壁纸背景使用。
-
-## 适配版本与许可
-
-- 在 **Kimi Code Desktop 1.8.0**（Windows 11）上实机开发与验证。
-- 代码采用 [MIT License](LICENSE)。
