@@ -2,7 +2,9 @@
 
 给 **Kimi Code Desktop** 加上漂亮动态背景与半透明皮肤层的轻量补丁：零后端进程、零网络上传、不改 `app.asar`、可与 KCM 用量面板共存。
 
-<!-- DEMO_VIDEO: 在 GitHub 网页编辑本 README 时，把 kimi-prism-wallpaper-demo.mp4 拖进编辑框，自动生成的视频链接会出现在这里（GitHub 原生支持内嵌播放）。发布 Release 后也可将链接放在下方。 -->
+https://github.com/Yuki-Anta/kimi-prism-wallpaper/releases/download/v0.1.0/kimi-prism-wallpaper-demo-voice.mp4
+
+> ▶️ 点击上方链接播放/下载带解说演示视频（38s 1080p，亦可在 [Release v0.1.0](https://github.com/Yuki-Anta/kimi-prism-wallpaper/releases/tag/v0.1.0) 页面观看）
 ### 界面与效果预览
 
 **设置面板全览**（配色 / 强调色 / 压暗模糊浓度滑杆 / 自适应切换）：
